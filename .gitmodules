@@ -1,0 +1,12 @@
+[submodule "rust/apps/medical-ai"]
+	path = rust/apps/medical-ai
+	url = https://github.com/havv-workspaces/rust-medical-ai.git
+	branch = dev
+[submodule "react/apps/medical-ai"]
+	path = react/apps/medical-ai
+	url = https://github.com/havv-workspaces/react-medical-ai.git
+	branch = dev
+[submodule "python/apps/medical-ai"]
+	path = python/apps/medical-ai
+	url = https://github.com/havv-workspaces/python-medical-ai.git
+	branch = dev
