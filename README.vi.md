@@ -3,6 +3,9 @@
 Thả một phim X-quang ngực, nhận 18 điểm mô hình và bản đồ vùng ảnh hưởng tính ngay trên máy bạn, rồi hỏi chatbot (Mun,
 một trợ lý AI) về các dấu hiệu ở phổi và tim. Chatbot trả lời tiếng Việt và ghi nguồn.
 
+Trang cũng mở được phim CT hoặc MRI (thư mục DICOM, ZIP của thư mục đó, hoặc tệp NIfTI) thành ba mặt cắt và một khung 3D,
+không dùng AI và không diễn giải gì. Điện thoại chỉ mở được hai CT mẫu.
+
 **Dùng thử: https://medical-ai-web.havv-tools.workers.dev**
 
 **Chỉ dùng cho nghiên cứu và học tập. Không phải thiết bị y tế, không thay thế bác sĩ.** Điểm số không phải xác suất mắc
