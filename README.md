@@ -3,8 +3,9 @@
 Drop a chest X-ray, get 18 model scores and an influence map computed on your own device, and ask a chatbot (Mun, an AI
 assistant) about lung and heart findings. The chatbot answers in Vietnamese and cites its sources.
 
-It also opens a CT or MRI scan (a DICOM folder, a ZIP of one, or a NIfTI file) as three planes and a 3D view, with no AI
-and no interpretation. Phones open the two sample CTs only.
+It also opens a CT or MRI scan (a DICOM folder, a ZIP of one, or a NIfTI file) as three planes and a 3D view. Nothing is
+interpreted. On a computer, one button on a chest CT outlines the five lung lobes and the trachea with a model running
+in the browser (TotalSegmentator, WebGPU); it can be wrong, above all in diseased lungs. Phones open the two sample CTs only.
 
 **Live: https://medical-ai-web.havv-tools.workers.dev**
 
